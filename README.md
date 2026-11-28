@@ -125,6 +125,10 @@ A separate reflection document is included in this repository to summarise the o
 
 ## Author
 
+**Name:** Nabada Dayarathna
+
+**Student Number:** 10965217
+
 **Module:** PUSL3205 – Large Language Models and Generative AI
 
 **University:** University of Plymouth
