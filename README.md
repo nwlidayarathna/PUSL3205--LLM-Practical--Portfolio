@@ -51,35 +51,55 @@ The repository is organised into separate folders for each laboratory activity.
 ```text
 PUSL3205-Large-Language-Models/
 │
-├── Lab_01_Sentiment_Analysis/
+├── Lab_Sheet_01
+│   ├── Readme.md
+│   └── notebook/
+│   └── results/
+│   └── .gitignore
+│
+├── Lab_Sheet_02
 │   ├── README.md
+│   └── mockups/
+│   └── activity-outcomes.pdf
+│   └── discussion-summary.pdf
+│   └── group_members.md
+│   └── resource-efficient-ai.pdf
+│
+├── Lab_Sheet_03
+│   ├── README.md
+│   └── notebook/
+│   └── results/
+│   └── .gitignore
+│
+├── Lab_Sheet_04
+│   ├── Readme.md
+│   └── notebook/
+│   └── data/
+│   └── results/
+│   └── .gitignore
+│
+├── Lab_Sheet_05
+│   ├── README.md
+│   ├── Screenshots/
 │   └── notebooks/
+│   └── .gitignore
+│   └── app.py
+│   └── ingest.py
+│   └── rag_pipeline.py
+│   └── requirements.txt
 │
-├── Lab_02_Student_Support_Chatbot/
-│   ├── README.md
-│   └── project_files/
-│
-├── Lab_03_Tiny_Transformer/
-│   ├── README.md
-│   └── notebooks/
-│
-├── Lab_04_LoRA_QLoRA/
-│   ├── README.md
-│   └── notebooks/
-│
-├── Lab_05_RAG/
-│   ├── README.md
-│   ├── documents/
-│   └── notebooks/
-│
-├── Lab_06_AI_Agents/
+├── Lab_Sheet_06
 │   ├── README.md
 │   ├── Part_A_Calculator_Agent/
 │   ├── Part_B_Agent_Memory/
 │   ├── Part_C_RAG_Agent/
 │   └── Part_D_Google_Calendar/
+│   └── notebook/
+│   └── screenshots/
+│   └── .gitignore
+│   └── requirements.txt
 │
-├── reflection.md
+├── Final_reflection.md
 └── README.md
 ```
 
