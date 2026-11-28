@@ -49,7 +49,7 @@ The following technologies and tools were explored across the practical sessions
 The repository is organised into separate folders for each laboratory activity.
 
 ```text
-PUSL3205-Large-Language-Models/
+PUSL3205- LLM Practical- Portfolio/
 │
 ├── Lab_Sheet_01
 │   ├── Readme.md
