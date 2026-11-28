@@ -10,22 +10,22 @@ The main purpose of this repository is to document the practical activities, imp
 
 ## Laboratory Activities
 
-### Lab 01 – Sentiment Analysis Using Traditional Machine Learning
+### Lab Sheet 01 – Sentiment Analysis Using Traditional Machine Learning
 Explored sentiment analysis using traditional machine learning techniques. This practical involved text preprocessing, feature extraction using Bag of Words and TF-IDF, model training, and performance evaluation.
 
-### Lab 02 – AI-Based Student-Support Chatbot
+### Lab Sheet 02 – AI-Based Student-Support Chatbot
 Worked as part of a group to develop an AI-based chatbot application designed to support students. This practical introduced the development of conversational AI applications to address student-related problems.
 
-### Lab 03 – Building a Tiny Transformer Language Model
+### Lab Sheet 03 – Building a Tiny Transformer Language Model
 Explored the fundamentals of Transformer language models by implementing a small character-level language model using PyTorch. This practical covered tokenisation, next-character prediction, model training, and text generation.
 
-### Lab 04 – Fine-Tuning LLMs Using LoRA and QLoRA
+### Lab Sheet 04 – Fine-Tuning LLMs Using LoRA and QLoRA
 Explored parameter-efficient fine-tuning techniques for adapting pretrained language models to specific tasks. The practical focused on LoRA, QLoRA, and evaluating model responses.
 
-### Lab 05 – Retrieval-Augmented Generation (RAG)
+### Lab Sheet 05 – Retrieval-Augmented Generation (RAG)
 Developed a RAG pipeline that retrieves relevant information from PDF documents and uses a language model to generate context-based responses. This practical covered document processing, text chunking, embeddings, vector databases, and information retrieval.
 
-### Lab 06 – Building Tool-Using AI Agents
+### Lab Sheet 06 – Building Tool-Using AI Agents
 Explored AI agents capable of interacting with external tools. The practical activities covered calculator tools, persistent memory using SQLite, RAG integration, and Google Calendar integration.
 
 ## Technologies and Tools
@@ -102,8 +102,6 @@ PUSL3205-Large-Language-Models/
 ├── Final_reflection.md
 └── README.md
 ```
-
-*Note: The folder structure is a suggested organisation. Update it to match the actual files and folders uploaded to the repository.*
 
 ## Learning Outcomes
 
