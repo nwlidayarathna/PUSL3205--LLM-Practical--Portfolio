@@ -111,8 +111,5 @@ A separate reflection document is included in this repository to summarise the o
 
 **University:** University of Plymouth
 
-**Repository:** https://github.com/nwlidayarathna/PUSL3205--LLM-Practical--Portfolio/tree/main
+**Repository:** https://github.com/nwlidayarathna/PUSL3205--LLM-Practical--Portfolio.git
 
----
-
-*This repository is maintained for academic and educational purposes.*
