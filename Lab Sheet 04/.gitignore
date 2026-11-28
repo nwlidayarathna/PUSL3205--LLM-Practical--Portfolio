@@ -1,0 +1,50 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Model weights and checkpoints
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Hugging Face downloaded models
+models/
+.cache/
+.cache/huggingface/
+huggingface_cache/
+
+# Training outputs
+outputs/
+runs/
+checkpoints/
+logs/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Python package files
+*.egg-info/

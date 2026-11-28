@@ -1,0 +1,15 @@
+{
+  "block_size": 128,
+  "n_embd": 128,
+  "n_head": 4,
+  "n_layer": 2,
+  "dropout": 0.1,
+  "batch_size": 64,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.01,
+  "epochs": 4,
+  "steps_per_epoch": 100,
+  "vocab_size": 92,
+  "trainable_parameters": 436828,
+  "dataset": "roneneldan/TinyStories"
+}

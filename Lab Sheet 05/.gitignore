@@ -1,0 +1,41 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+rag_env
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ChromaDB generated database
+chroma_db/
+chroma.sqlite3/
+
+# Downloaded model cache
+.cache/
+.cache/huggingface/
+models/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Generated files
+outputs/

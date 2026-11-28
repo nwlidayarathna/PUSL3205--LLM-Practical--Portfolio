@@ -1,0 +1,7 @@
+{
+  "training_loss": 2.0184128642082215,
+  "validation_loss": 2.0732155958811442,
+  "validation_perplexity": 7.950347161938227,
+  "training_seconds": 10.05812120437622,
+  "trainable_parameters": 436828
+}

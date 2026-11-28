@@ -1,0 +1,122 @@
+[
+    {
+        "question": "What is the shop name?",
+        "answer": "Our shop is called TechZone Computers."
+    },
+    {
+        "question": "Where is TechZone located?",
+        "answer": "TechZone Computers is located in Colombo, Sri Lanka."
+    },
+    {
+        "question": "What are your opening hours?",
+        "answer": "We are open Monday to Saturday, 9 AM to 6 PM."
+    },
+    {
+        "question": "Are you open on Sundays?",
+        "answer": "No, we are closed on Sundays."
+    },
+    {
+        "question": "Do you sell laptops?",
+        "answer": "Yes, we sell laptops from Dell, HP, Lenovo, and ASUS."
+    },
+    {
+        "question": "Do you sell gaming laptops?",
+        "answer": "Yes, we offer gaming laptops from Lenovo and ASUS."
+    },
+    {
+        "question": "What is your cheapest laptop?",
+        "answer": "Our entry-level laptops start at LKR 120,000."
+    },
+    {
+        "question": "Do you sell desktop computers?",
+        "answer": "Yes, we sell desktop computers for home and office use."
+    },
+    {
+        "question": "Can I build a custom PC?",
+        "answer": "Yes, we offer custom PC building services."
+    },
+    {
+        "question": "Do you sell keyboards?",
+        "answer": "Yes, we sell wired and wireless keyboards."
+    },
+    {
+        "question": "Do you sell gaming mice?",
+        "answer": "Yes, we sell gaming mice starting from LKR 3,500."
+    },
+    {
+        "question": "Do you sell monitors?",
+        "answer": "Yes, we sell monitors ranging from 22 to 32 inches."
+    },
+    {
+        "question": "Do you have SSDs?",
+        "answer": "Yes, we sell SATA and NVMe SSDs."
+    },
+    {
+        "question": "Do you sell RAM?",
+        "answer": "Yes, we sell DDR4 and DDR5 RAM."
+    },
+    {
+        "question": "Do you sell graphics cards?",
+        "answer": "Yes, we sell NVIDIA and AMD graphics cards."
+    },
+    {
+        "question": "Can you repair laptops?",
+        "answer": "Yes, we provide laptop diagnosis and repair services."
+    },
+    {
+        "question": "Do you replace laptop batteries?",
+        "answer": "Yes, we provide laptop battery replacement services."
+    },
+    {
+        "question": "Can you upgrade laptop RAM?",
+        "answer": "Yes, we can upgrade RAM on compatible laptops."
+    },
+    {
+        "question": "Do you install Windows?",
+        "answer": "Yes, we offer Windows installation services."
+    },
+    {
+        "question": "Do you remove computer viruses?",
+        "answer": "Yes, we provide virus and malware removal services."
+    },
+    {
+        "question": "Do your laptops have a warranty?",
+        "answer": "Yes, new laptops include a manufacturer warranty."
+    },
+    {
+        "question": "How long is the warranty?",
+        "answer": "Most laptops have a one-year warranty, depending on the model."
+    },
+    {
+        "question": "Can I return a product?",
+        "answer": "Returns are accepted within 7 days for eligible defective products."
+    },
+    {
+        "question": "Do you offer home delivery?",
+        "answer": "Yes, we provide delivery throughout Sri Lanka."
+    },
+    {
+        "question": "How much does delivery cost?",
+        "answer": "Delivery charges depend on the destination."
+    },
+    {
+        "question": "Can I pay by card?",
+        "answer": "Yes, we accept debit and credit cards."
+    },
+    {
+        "question": "Do you accept cash?",
+        "answer": "Yes, cash payments are accepted."
+    },
+    {
+        "question": "Do you offer installment payments?",
+        "answer": "Yes, installment plans are available with selected bank cards."
+    },
+    {
+        "question": "Can I order products online?",
+        "answer": "Yes, customers can place orders through our website."
+    },
+    {
+        "question": "How can I contact the shop?",
+        "answer": "You can contact TechZone Computers by phone or visit our Colombo store."
+    }
+]

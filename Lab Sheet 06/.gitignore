@@ -1,0 +1,51 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# Environment variables and API credentials
+.env
+.env.*
+!.env.example
+
+# Google authentication credentials
+credentials.json
+token.json
+client_secret*.json
+
+# SQLite memory databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Model files
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Generated databases and outputs
+chroma_db/
+
+# Downloaded models
+.cache/
+models/
